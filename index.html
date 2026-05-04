@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dávid Pilný</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <span class="nav-name">Dávid Pilný</span>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <h1>Dávid Pilný</h1>
+      <p class="hero-tagline">Flutter Developer</p>
+      <p class="hero-location">Bratislava, Slovakia &mdash; davis.pilny@gmail.com</p>
+      <div class="hero-links">
+        <a href="https://github.com/boongxs" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/d%C3%A1vid-piln%C3%BD-4268a228b/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm a self-taught developer from Bratislava with a passion for building software. 
+        I got into programming by picking up whatever language 
+        or framework a project called for, and that curiosity has stuck. I still spin 
+        up personal projects whenever I want to get hands-on with something new. Right 
+        now I'm actively looking for my first professional role where I can keep 
+        growing alongside a team.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3>Stepstones</h3>
+            <span class="subtitle">Local media library organizer for Windows</span>
+          </div>
+          <a href="https://github.com/boongxs/StepstonesFlutter" class="card-link" target="_blank" rel="noopener">View →</a>
+        </div>
+        <p>A Flutter desktop application for managing local media collections. Features include folder-based library sync, grid browsing with infinite scroll, tag-based search, duplicate detection via xxh3 hashing, bulk operations, video/audio playback via FFmpeg, and portable .stepstone backup packages. Built with a clean layered architecture using GetIt for dependency injection, Provider for state management, and Drift as a type-safe SQLite ORM.</p>
+        <div class="tags">
+          <span class="tag">Flutter</span>
+          <span class="tag">Dart</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">Drift</span>
+          <span class="tag">FFmpeg</span>
+          <span class="tag">Windows</span>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="tags">
+            <span class="tag">Dart</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Frameworks &amp; Libraries</h4>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">Drift</span>
+            <span class="tag">Provider</span>
+            <span class="tag">GetIt</span>
+            <span class="tag">FFmpeg</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Tools &amp; Platforms</h4>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Windows</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Dávid Pilný &mdash; <a href="mailto:davis.pilny@gmail.com">davis.pilny@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
